@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="../style.css">
+	<title>Portfolio project browser</title>
+</head>
+
+<body>
+	<header>
+		<nav>
+			<a href="../index.html">Home</a> -
+			<a href="../index.html#Leerbedrijf">Apprenticeship</a> -
+			<a href="../index.html#Educatief">Educational</a> -
+			<a href="../index.html#Baanperspectief">Job Perspective</a> -
+			<a href="../index.html#Portfolio">Portfolio</a> -
+			<a href="../index.html#Templates">Templates</a>
+		</nav>
+	</header>
+	<main>
+		<h1>Portfolio project browser</h1>
+		<p class="inleiding">
+			A video about an example portfolio project.
+		</p>
+		<p class="container-embedded-content">
+			<iframe class="embedded-content" src="../../media/video/create_browser_project.mp4">
+				This browser does not support mp4. Please download to view it:
+				<a href="../../media/video/create_browser_project.mp4">Download mp4</a>
+			</iframe>
+		</p>
+		<h3>Step-by-step instructions</h3>
+		<p>
+			1. Launch Visual Studio.
+			<br>
+			2. In the 'Create a new project' screen, type 'Windows.forms c#' in the search box. // a windows form (also
+			called winform) is a Windows app.
+			<br>
+			3. Choose the top option. // download the template for a desktop app.
+			<br>
+			4. In the 'Configure your new project' screen, type the name of your project.
+			<br>
+			5. Click 'Next'.
+			<br>
+			6. In the 'Additional information' screen, ensure .NET 8.0 is selected and click 'Create'. // This ensures
+			your app stays integrated with Windows in the future.
+			<br>
+			7. Wait until 'Form1' appears. This is the GUI you have created. // The GUI is what you see on your computer
+			screen when you run the app on Windows.
+			<br>
+			8. Go to the top menu of Visual Studio starting with 'File Edit View'. In that list, you will find 'Tools'.
+			<br>
+			9. Under 'Tools', find 'NuGet Package Manager' and then the submenu 'Manage NuGet Packages for Solution'.
+			<br>
+			10. Click 'Manage NuGet Packages for Solution'.
+			<br>
+			11. A new tab opens in VS. At the top of this screen, you will see 'Browse Installed Updates Consolidate'.
+			<br>
+			12. Click 'Browse' and type 'webview2 winforms' in the search box.
+			<br>
+			13. Select the 'Microsoft.Web.WebView2' option (the top option).
+			<br>
+			14. A new column appears on the right, with 'Microsoft.Web.WebView2' at the top.
+			<br>
+			15. Click 'Project' here. It is fine if the checkbox below is also checked.
+			<br>
+			16. Click the 'Install' button.
+			<br>
+			17. In the pop-up screen, click 'Apply'. // you have now downloaded the browser library into your app.
+			<br>
+			18. Close the 'NuGet - Solution' tab and return to 'Form1.cs [Design]'. // The functionality you see on
+			'Form1.cs [Design]' is called the Designer.
+			<br>
+			19. Next to the Designer, on the left side, you will see the 'Toolbox' tab. Click it to open the Toolbox.
+			<br>
+			20. Inside the Toolbox, under 'Pointer', click 'WebView2 (Microsoft etc.)'.
+			<br>
+			21. Click on the Designer. The Toolbox will close, and you will have a WebView2 element in your Designer.
+			<br>
+			22. Resize it. Follow the video for details.
+		</p>
+		<p class="inleiding">
+			And this could be the result.
+		</p>
+		<p class="container-embedded-content">
+			<iframe class="embedded-content" src="../../media/video/klassiekeMuziekBrowserV1.mp4">
+				This browser does not support mp4. Please download to view it:
+				<a href="../../media/video/klassiekeMuziekBrowserV1.mp4">Download mp4</a>
+			</iframe>
+		</p>
+	</main>
+
+	<footer>
+		<hr>
+		<p>
+			<a href="../../media/loca.png">Location:</a> Betahuis, Wilhelminaplein 25, 6411 KW Heerlen
+		</p>
+		<p>
+			Contact:<br>
+			mobile: 06 23 56 26 30<br>
+			email: jules.vannuijs@bee-organisation.com
+		</p>
+		<hr>
+		<p>© 2025 Bee, with the exception of the ISTQB Foundation Level Syllabus and the UWV report on IT professions.
+		</p>
+	</footer>
+
+</body>
+
+</html>
